@@ -7,3 +7,13 @@ http://www.chrisharrison.net/index.php/Research/Toffee
 
 Skinput by C. Harrison: detection touch on forearm with acoustic fingerprinting
 http://www.chrisharrison.net/index.php/Research/Skinput
+
+# Code
+
+Relevant code for "pART bench" support:
+
+Reactivision: https://github.com/mkalten/reacTIVision
+relevant issue: https://github.com/mkalten/reacTIVision/issues/3
+
+TUIO.js: https://github.com/fe9lix/Tuio.js
+relevant issue: https://github.com/fe9lix/Tuio.js/issues/4
