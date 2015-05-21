@@ -4,7 +4,7 @@ We tested the capability of two microphones to receive sound transmitted by diff
 
 The table surface was divided into 8 equally sized squares with an area of 50x50 cm². The squares are labeled from 0 to 7. The microphone and the pickup were located in the squares labeled 6 and 7, respectively. Said layout can be seen in the following image.
 
-<center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/TableFrequencyResponse_Blank.png" alt="Blank Table Layout" width="15%" height="15%" /></center>
+<center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/TableFrequencyResponse_Blank_small.png" alt="Blank Table Layout" width="15%" height="15%"/></center>
 
 We tested the following devices:
 * Google Nexus 4
@@ -21,13 +21,18 @@ Therefore we explicitly measured the following frequencies for each of the devic
 * 21.1 kHz
 * 22   kHz
 
+The following images show the frequency response for the different test setups, where the color coding indicates the signal-to-noise ratio for each of the eight squares according to this key:
+<p align="center">
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Legend_small.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 18 kHz" width="40%" height="40%" />
+</p>
+
 ## Nexus 4 - Microphone [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
 
 <p align="center">
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 18 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 20.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 21.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 22 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 22 kHz" width="15%" height="15%" />
 </p>
 ### Frequency Response Images of Squares 0 - 7
 <p align="center">
@@ -104,10 +109,10 @@ Therefore we explicitly measured the following frequencies for each of the devic
 
 ## Nexus 4 - Pickup [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
 <p align="center">
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 18 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 20.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 21.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 22 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 22 kHz" width="15%" height="15%" />
 </p>
 
 ### Frequency Response Images of Squares 0 - 7
@@ -186,10 +191,10 @@ Therefore we explicitly measured the following frequencies for each of the devic
 
 ## Nexus 5 (Upright) - Microphone [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
 <p align="center">
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 18 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 20.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 21.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 22 kHz" width="15%" height="15%" /></center>
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 22 kHz" width="15%" height="15%" /></center>
 </p>
 
 ### Frequency Response Images of Squares 0 - 7
@@ -267,10 +272,10 @@ Therefore we explicitly measured the following frequencies for each of the devic
 
 ## Nexus 5 (Upright) - Pickup [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
 <p align="center">
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 18 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 20.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 21.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 22 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 22 kHz" width="15%" height="15%" />
 </p>
 
 ### Frequency Response Images of Squares 0 - 7
@@ -348,10 +353,10 @@ Therefore we explicitly measured the following frequencies for each of the devic
 
 ## Quadral Speaker - Microphone [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
 <p align="center">
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 18 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 20.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 21.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 22 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 22 kHz" width="15%" height="15%" />
 </p>
 
 ### Frequency Response Images of Squares 0 - 7
@@ -429,10 +434,10 @@ Therefore we explicitly measured the following frequencies for each of the devic
 
 ## Quadral Speaker - Pickup [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
 <p align="center">
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 18 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 20.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 21.1 kHz" width="15%" height="15%" />
-<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 22 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/TableFrequencyResponse_small.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 22 kHz" width="15%" height="15%" />
 </p>
 
 ### Frequency Response Images of Squares 0 - 7
@@ -509,3 +514,13 @@ Therefore we explicitly measured the following frequencies for each of the devic
 </p>
 
 
+***
+
+
+In conclusion it seems, that the speaker of the smartphones are not able to reproduce the non-audible frequencies too well, which leads to three possible options for position recognition enhancement:
+
+1. switch to audible frequencies and using short-term sine pulses (PREFERRED)
+
+2. mount flat external speakers on the smartphones in order to get high quality high frequencies (-> expensive)
+
+3. add additional sensors (-> will need more input channels for the sound card)
