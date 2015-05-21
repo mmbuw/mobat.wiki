@@ -1,0 +1,28 @@
+# Sound Emitter Test
+
+We tested the capability of two microphones to receive sound transmitted by different Smartphones and PC-Speakers through/along a table of the dimensions 2.0x1.0x(**todo**:measure height) m. The used microphones (1 acoustic guitar pickup and 1 microphone [**todo**: put exact types down]) were mounted each on one corner of the table.
+
+The table surface was divided into 8 equally sized squares with an area of 50x50 cm². The squares are labeled from 0 to 7. The microphone and the pickup were located in the squares labeled 6 and 7, respectively. Said layout can be seen in the following image.
+
+<center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/TableFrequencyResponse_Blank.png" alt="Blank Table Layout" width="15%" height="15%" /></center>
+
+We tested the following devices:
+* Google Nexus 4
+* Google Nexus 5
+* Quadral Speakers connected to the Nexus 5 [**todo: note exact speaker type**]
+
+Since we wanted to test the capability of the devices to transmit the sound via the table we needed to put the speakers close to the surface. Unfortunately, the Nexus 5 has its speakers mounted on one edge, which means that we potentially lose a lot of the signal to start with. Therefore we tested the Nexus 5 in an upright mode, holding it against the table with the lower edge, and a lying mode, which is more natural but may introduce the problems mentioned before.
+
+Furthermore, we wanted to use frequencies that are completely out of the hearing range of a human, or at least high enough, that it is likely that a majority of people is not influenced by a constant audio signal.
+Therefore we chose to test an audio range from 18 to 22 kiloHertz with a granularity of approximately 1000 Hertz. However, at the time of this test we measured a noise peak at 19 kiloHertz, which we were not able to eliminate due to lacking knowlede of the cause. 
+Therefore we explicitly measured the following frequencies for each of the devices:
+* 18   kHz
+* 20.1 kHz
+* 21.1 kHz
+* 22   kHz
+
+
+ 
+
+
+
