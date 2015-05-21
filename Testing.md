@@ -21,18 +21,491 @@ Therefore we explicitly measured the following frequencies for each of the devic
 * 21.1 kHz
 * 22   kHz
 
-## Nexus 4 - Microphone [18 kHz, 20.1 kHz, 21.1 kHz, 20 kHz]
-<center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center>
+## Nexus 4 - Microphone [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
 
-## Nexus 4 - Pickup [18 kHz, 20.1 kHz, 21.1 kHz, 20 kHz]
-<center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center>
+<p align="center">
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Mic - 22 kHz" width="15%" height="15%" />
+</p>
+### Frequency Response Images of Squares 0 - 7
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/spectrum_18khz_field0.png">18kHz__0</href>
 
-## Nexus 5 (Upright) - Microphone [18 kHz, 20.1 kHz, 21.1 kHz, 20 kHz]
-<center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center>
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/spectrum_18khz_field1.png">18kHz__1</href>
 
-## Nexus 5 (Upright) - Pickup [18 kHz, 20.1 kHz, 21.1 kHz, 20 kHz]
-<center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center></center><center><img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/TableFrequencyResponse.png" alt="Blank Table Layout" width="15%" height="15%" /></center>
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/spectrum_18khz_field2.png">18kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/spectrum_18khz_field3.png">18kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/spectrum_18khz_field4.png">18kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/spectrum_18khz_field5.png">18kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/spectrum_18khz_field6.png">18kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/18khz/spectrum_18khz_field7.png">18kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/spectrum_20.1khz_field0.png">20.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/spectrum_20.1khz_field1.png">20.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/spectrum_20.1khz_field2.png">20.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/spectrum_20.1khz_field3.png">20.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/spectrum_20.1khz_field4.png">20.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/spectrum_20.1khz_field5.png">20.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/spectrum_20.1khz_field6.png">20.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/20.1khz/spectrum_20.1khz_field7.png">20.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/spectrum_21.1khz_field0.png">21.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/spectrum_21.1khz_field1.png">21.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/spectrum_21.1khz_field2.png">21.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/spectrum_21.1khz_field3.png">21.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/spectrum_21.1khz_field4.png">21.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/spectrum_21.1khz_field5.png">21.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/spectrum_21.1khz_field6.png">21.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/21.1khz/spectrum_21.1khz_field7.png">21.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/spectrum_22khz_field0.png">22kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/spectrum_22khz_field1.png">22kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/spectrum_22khz_field2.png">22kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/spectrum_22khz_field3.png">22kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/spectrum_22khz_field4.png">22kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/spectrum_22khz_field5.png">22kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/spectrum_22khz_field6.png">22kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Mic/22khz/spectrum_22khz_field7.png">22kHz__7</href>
+</p>
+
+## Nexus 4 - Pickup [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
+<p align="center">
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 4 - 1 Pickup - 22 kHz" width="15%" height="15%" />
+</p>
+
+### Frequency Response Images of Squares 0 - 7
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/spectrum_18khz_field0.png">18kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/spectrum_18khz_field1.png">18kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/spectrum_18khz_field2.png">18kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/spectrum_18khz_field3.png">18kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/spectrum_18khz_field4.png">18kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/spectrum_18khz_field5.png">18kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/spectrum_18khz_field6.png">18kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/18khz/spectrum_18khz_field7.png">18kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/spectrum_20.1khz_field0.png">20.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/spectrum_20.1khz_field1.png">20.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/spectrum_20.1khz_field2.png">20.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/spectrum_20.1khz_field3.png">20.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/spectrum_20.1khz_field4.png">20.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/spectrum_20.1khz_field5.png">20.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/spectrum_20.1khz_field6.png">20.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/20.1khz/spectrum_20.1khz_field7.png">20.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/spectrum_21.1khz_field0.png">21.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/spectrum_21.1khz_field1.png">21.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/spectrum_21.1khz_field2.png">21.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/spectrum_21.1khz_field3.png">21.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/spectrum_21.1khz_field4.png">21.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/spectrum_21.1khz_field5.png">21.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/spectrum_21.1khz_field6.png">21.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/21.1khz/spectrum_21.1khz_field7.png">21.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/spectrum_22khz_field0.png">22kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/spectrum_22khz_field1.png">22kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/spectrum_22khz_field2.png">22kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/spectrum_22khz_field3.png">22kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/spectrum_22khz_field4.png">22kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/spectrum_22khz_field5.png">22kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/spectrum_22khz_field6.png">22kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus4_1Pickup/22khz/spectrum_22khz_field7.png">22kHz__7</href>
+</p>
 
 
+## Nexus 5 (Upright) - Microphone [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
+<p align="center">
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Mic - 22 kHz" width="15%" height="15%" /></center>
+</p>
+
+### Frequency Response Images of Squares 0 - 7
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/spectrum_18khz_field0.png">18kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/spectrum_18khz_field1.png">18kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/spectrum_18khz_field2.png">18kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/spectrum_18khz_field3.png">18kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/spectrum_18khz_field4.png">18kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/spectrum_18khz_field5.png">18kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/spectrum_18khz_field6.png">18kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/18khz/spectrum_18khz_field7.png">18kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/spectrum_20.1khz_field0.png">20.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/spectrum_20.1khz_field1.png">20.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/spectrum_20.1khz_field2.png">20.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/spectrum_20.1khz_field3.png">20.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/spectrum_20.1khz_field4.png">20.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/spectrum_20.1khz_field5.png">20.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/spectrum_20.1khz_field6.png">20.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/20.1khz/spectrum_20.1khz_field7.png">20.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/spectrum_21.1khz_field0.png">21.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/spectrum_21.1khz_field1.png">21.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/spectrum_21.1khz_field2.png">21.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/spectrum_21.1khz_field3.png">21.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/spectrum_21.1khz_field4.png">21.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/spectrum_21.1khz_field5.png">21.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/spectrum_21.1khz_field6.png">21.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/21.1khz/spectrum_21.1khz_field7.png">21.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/spectrum_22khz_field0.png">22kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/spectrum_22khz_field1.png">22kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/spectrum_22khz_field2.png">22kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/spectrum_22khz_field3.png">22kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/spectrum_22khz_field4.png">22kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/spectrum_22khz_field5.png">22kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/spectrum_22khz_field6.png">22kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Mic/22khz/spectrum_22khz_field7.png">22kHz__7</href>
+</p>
+
+## Nexus 5 (Upright) - Pickup [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
+<p align="center">
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Nexus 5 - 1 Pickup - 22 kHz" width="15%" height="15%" />
+</p>
+
+### Frequency Response Images of Squares 0 - 7
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/spectrum_18khz_field0.png">18kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/spectrum_18khz_field1.png">18kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/spectrum_18khz_field2.png">18kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/spectrum_18khz_field3.png">18kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/spectrum_18khz_field4.png">18kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/spectrum_18khz_field5.png">18kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/spectrum_18khz_field6.png">18kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/18khz/spectrum_18khz_field7.png">18kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/spectrum_20.1khz_field0.png">20.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/spectrum_20.1khz_field1.png">20.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/spectrum_20.1khz_field2.png">20.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/spectrum_20.1khz_field3.png">20.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/spectrum_20.1khz_field4.png">20.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/spectrum_20.1khz_field5.png">20.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/spectrum_20.1khz_field6.png">20.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/20.1khz/spectrum_20.1khz_field7.png">20.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/spectrum_21.1khz_field0.png">21.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/spectrum_21.1khz_field1.png">21.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/spectrum_21.1khz_field2.png">21.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/spectrum_21.1khz_field3.png">21.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/spectrum_21.1khz_field4.png">21.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/spectrum_21.1khz_field5.png">21.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/spectrum_21.1khz_field6.png">21.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/21.1khz/spectrum_21.1khz_field7.png">21.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/spectrum_22khz_field0.png">22kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/spectrum_22khz_field1.png">22kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/spectrum_22khz_field2.png">22kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/spectrum_22khz_field3.png">22kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/spectrum_22khz_field4.png">22kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/spectrum_22khz_field5.png">22kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/spectrum_22khz_field6.png">22kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Nexus5_Upright_1Pickup/22khz/spectrum_22khz_field7.png">22kHz__7</href>
+</p>
+
+## Quadral Speaker - Microphone [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
+<p align="center">
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Mic - 22 kHz" width="15%" height="15%" />
+</p>
+
+### Frequency Response Images of Squares 0 - 7
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/spectrum_18khz_field0.png">18kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/spectrum_18khz_field1.png">18kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/spectrum_18khz_field2.png">18kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/spectrum_18khz_field3.png">18kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/spectrum_18khz_field4.png">18kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/spectrum_18khz_field5.png">18kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/spectrum_18khz_field6.png">18kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/18khz/spectrum_18khz_field7.png">18kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/spectrum_20.1khz_field0.png">20.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/spectrum_20.1khz_field1.png">20.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/spectrum_20.1khz_field2.png">20.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/spectrum_20.1khz_field3.png">20.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/spectrum_20.1khz_field4.png">20.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/spectrum_20.1khz_field5.png">20.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/spectrum_20.1khz_field6.png">20.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/20.1khz/spectrum_20.1khz_field7.png">20.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/spectrum_21.1khz_field0.png">21.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/spectrum_21.1khz_field1.png">21.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/spectrum_21.1khz_field2.png">21.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/spectrum_21.1khz_field3.png">21.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/spectrum_21.1khz_field4.png">21.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/spectrum_21.1khz_field5.png">21.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/spectrum_21.1khz_field6.png">21.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/21.1khz/spectrum_21.1khz_field7.png">21.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/spectrum_22khz_field0.png">22kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/spectrum_22khz_field1.png">22kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/spectrum_22khz_field2.png">22kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/spectrum_22khz_field3.png">22kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/spectrum_22khz_field4.png">22kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/spectrum_22khz_field5.png">22kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/spectrum_22khz_field6.png">22kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Mic/22khz/spectrum_22khz_field7.png">22kHz__7</href>
+</p>
+
+## Quadral Speaker - Pickup [18 kHz, 20.1 kHz, 21.1 kHz, 22 kHz]
+<p align="center">
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 18 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 20.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 21.1 kHz" width="15%" height="15%" />
+<img src="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/TableFrequencyResponse.png" alt="Frequency Response Table Quadral Speakers - 1 Pickup - 22 kHz" width="15%" height="15%" />
+</p>
+
+### Frequency Response Images of Squares 0 - 7
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/spectrum_18khz_field0.png">18kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/spectrum_18khz_field1.png">18kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/spectrum_18khz_field2.png">18kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/spectrum_18khz_field3.png">18kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/spectrum_18khz_field4.png">18kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/spectrum_18khz_field5.png">18kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/spectrum_18khz_field6.png">18kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/18khz/spectrum_18khz_field7.png">18kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/spectrum_20.1khz_field0.png">20.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/spectrum_20.1khz_field1.png">20.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/spectrum_20.1khz_field2.png">20.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/spectrum_20.1khz_field3.png">20.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/spectrum_20.1khz_field4.png">20.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/spectrum_20.1khz_field5.png">20.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/spectrum_20.1khz_field6.png">20.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/20.1khz/spectrum_20.1khz_field7.png">20.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/spectrum_21.1khz_field0.png">21.1kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/spectrum_21.1khz_field1.png">21.1kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/spectrum_21.1khz_field2.png">21.1kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/spectrum_21.1khz_field3.png">21.1kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/spectrum_21.1khz_field4.png">21.1kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/spectrum_21.1khz_field5.png">21.1kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/spectrum_21.1khz_field6.png">21.1kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/21.1khz/spectrum_21.1khz_field7.png">21.1kHz__7</href>
+</p>
+
+<p align="center">
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/spectrum_22khz_field0.png">22kHz__0</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/spectrum_22khz_field1.png">22kHz__1</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/spectrum_22khz_field2.png">22kHz__2</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/spectrum_22khz_field3.png">22kHz__3</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/spectrum_22khz_field4.png">22kHz__4</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/spectrum_22khz_field5.png">22kHz__5</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/spectrum_22khz_field6.png">22kHz__6</href>
+
+<a href="https://github.com/Nyran/tangible-tablet-tabletop/blob/master/WikiPictures/Test_Frequency_Plots/Speaker_1Pickup/22khz/spectrum_22khz_field7.png">22kHz__7</href>
+</p>
 
 
