@@ -22,6 +22,10 @@ suggested style:
 
 **enums**  - CAPITAL_LETTERS
 
+## Types
+**indices and sizes**  - std::size_t
+
+**1byte sized type**  - uint8_t
 
 ## Brackets
 something {
@@ -48,6 +52,9 @@ Class()
 (1space),member2{val2}
 
 {}
+
+## Tabs
+2 spaces wide
 
 
 ## sources
