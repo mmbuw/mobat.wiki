@@ -1,7 +1,9 @@
 suggested style: 
 
 ## Naming:
-**Class types**  - CapitalCamelCase
+**file names**  - snake_case
+
+**class types**  - CapitalCamelCase
 
 **struct types**  - snake_case
 
