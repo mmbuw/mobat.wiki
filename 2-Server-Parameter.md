@@ -76,14 +76,14 @@ In the current implementation, the positions of the microphones also implicitly 
 The given frequencies are registered at the server in order to do analyzation for a specified range around the specified values. Only defined values (and a close neighborhood) will be recognized, but the ID will always be one of the specified frequencies.
 
 ## Parameters
-* **audio_device_sampling_rate** [ _float_ ] : depending on the sampling rate of your audio device, a different value has to be entered here. this is important, since the resulting frequencies of the discrete fourier transform (DFT) are dependent on this number. Choosing a sampling rate different than the one of your device will result in wrong determined frequencies. This value can be assumed to be 44100.0 or 48000.0 for standard devices, but do make sure to look this value up.
-
 * **known_frequencies** [ _[list of uints]_ ] : specifies the frequencies that the system listens to
 
 # Recording
 Although this parameter can be adjusted, it is advised not to do so unless you know exactly what you are doing. Shorter recording intervals may not be necessarily supported by certain audio devices, longer ones lead to longer processing times, therefore a longer delay.
 
 ## Parameters
+* **audio_device_sampling_rate** [ _float_ ] : depending on the sampling rate of your audio device, a different value has to be entered here. this is important, since the resulting frequencies of the discrete fourier transform (DFT) are dependent on this number. Choosing a sampling rate different than the one of your device will result in wrong determined frequencies. This value can be assumed to be 44100.0 or 48000.0 for standard devices, but do make sure to look this value up.
+
 * **max_recording_time** [ _uint32_ ] : the longest recording interval of the audio card in **microseconds**. the server may try to super sample the recording buffer to reduce latency.
 
 # Locator related
