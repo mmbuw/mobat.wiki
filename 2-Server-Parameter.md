@@ -1,3 +1,16 @@
+**Quicklink to Parameters:**
+* [Signal Visualization](https://github.com/mmbuw/mobat/wiki/2-Server-Parameter#signal-visualization)
+* [Verbosity](https://github.com/mmbuw/mobat/wiki/2-Server-Parameter#verbosity)
+* [UDP related](https://github.com/mmbuw/mobat/wiki/2-Server-Parameter#udp-related)
+* [Microphone related](https://github.com/mmbuw/mobat/wiki/2-Server-Parameter#microphone-related)
+* [Observed Frequencies](https://github.com/mmbuw/mobat/wiki/2-Server-Parameter#observed-frequencies)
+* [Recording](https://github.com/mmbuw/mobat/wiki/2-Server-Parameter#recording)
+* [Locator related](https://github.com/mmbuw/mobat/wiki/2-Server-Parameter#locator-related)
+* [Analyzer related](https://github.com/mmbuw/mobat/wiki/2-Server-Parameter#analyzer-related)
+* [FFT related](https://github.com/mmbuw/mobat/wiki/2-Server-Parameter#fft-related)
+
+***
+
 The MoBat server is configurable on certain levels. Not only the position of the microphones, and therefore the tracking space is specified in the server-configuration file, but also parameters influencing the filtering and analyzation of incoming sound signals.
 
 In the following, the different parameters specified in **the default_server.conf** are explained shortly.
@@ -115,4 +128,3 @@ High values tend to mix up different frequencies, but are needed if the **fft_wi
 * **normalization_range_lower_limit** [ _float_ ] : defines a **lower** limit for normalization of the frequency sums. The normalization is done by all values between **normalization_range_lower_limit** and **normalization_range_upper_limit**, except for the frequency slices around the **known_frequencies**
 
 * **normalization_range_upper_limit** [ _float_ ] : defines an **upper** limit for normalization of the frequency sums. The normalization is done by all values between **normalization_range_lower_limit** and **normalization_range_upper_limit**, except for the frequency slices around the **known_frequencies**
-
