@@ -95,13 +95,24 @@ The parameters in this section specify thresholds for determining a position on 
 * **max_sample_distance** [ _uint32_ ] : After peaks in the signals of each channel have been determined, the algorithm chooses the 4 closest peaks and matches them in order to pass these values to the position estimation. However, only distances below or equal **max_sample_distance** are considered. Therefore, low values may result in obtaining no signal at all. Increasing values have to be chosen for increasing tracking spaces. An estimation of a realistic value can be made by considering the speed of sound and the distances of the microphones to each other.
 
 # FFT related
-These parameters specify the core part of the whole position detection pipeline and 
+These parameters specify the core part of the whole position detection pipeline and are sensitive to latency as well as the accuracy of the system.
 
-num_splitted_fourier_chunks             :5.0
-num_analyzed_fourier_chunks             :4
-ffts_per_frame                          :30
-fft_window_size                         :128
-fft_smoothing_sample_num                :100
-normalization_range_lower_limit         :13000.0
-normalization_range_upper_limit         :20002.0
-frequency_slice_size                    :300
+## Parameters
+* **num_splitted_fourier_chunks** [ _float_ ] : specifies the number of equally sized chunks the input buffer is split into. choosing this number too high results into chunks that do not contain distinct peaks. choosing this number too low results in too many peaks in one chunk, therefore poor update rates
+
+* **num_analyzed_fourier_chunks** [ _uint32_ ] : specifies the amount of chunks that should actually be analyzed. This parameter should be **less or equal** to **num_splitted_fourier_chunks** and has to be an **integer** (whereas the total number might be a float in order to control the split)
+
+
+* **fft_window_size** [ _uint32_ ] : specifies the number of audio samples that serve as input for the fast fourier transform. A high value leads to good frequency, but bad temporal resolution. Low values do the opposite, respectively.
+
+* **ffts_per_frame** [ _uint32_ ] : specifies the number of fourier transforms that should be done consecutively, in order to get an impression of frequencies over a **time interval**. High values will increase the total processing time of the algorithm signifantly, but increase temporal resolution. Low values do the opposite, respectively.
+
+* **fft_smoothing_sample_num** [ _uint32_ ] : after the fourier transform, the frequency sums get smoothed in order to avoid wrong peaks in the neighborhood of the actual peaks. This number indicates the total number of samples taken into account for smoothing. Extremely high values will increase the processing time significantly, but smooth the result nicely. Low values do not influence the processing time at all, but leave the signal almost unchanged. Judging from our experience, values between 50 and 100 perform nicely in smoothing and do not have a huge impact on the processing time. Note, that smoothing can be implemented more efficiently in the future by doing this in the frequency domain instead of the temporal domain.
+
+* **frequency_slice_size** [ _uint32_ ] : defines the number of sample number used for determining the known frequencies. This is necessary, since the presence of the actual listened frequency is fuzzy, due to imperfections of speaker and recorder characteristics, and the spatial resolution of the fourier transform. For example, a **frequency_slice_size** of 300 combined with **known_frequencies** 17000 and 19000 will look up to 150 samples to the left and right of those frequencies, therefore 16850-17150 and 18850-19150.
+High values tend to mix up different frequencies, but are needed if the **fft_window_size** is low, and vice versa. 
+
+* **normalization_range_lower_limit** [ _float_ ] : defines a **lower** limit for normalization of the frequency sums. The normalization is done by all values between **normalization_range_lower_limit** and **normalization_range_upper_limit**, except for the frequency slices around the **known_frequencies**
+
+* **normalization_range_upper_limit** [ _float_ ] : defines an **upper** limit for normalization of the frequency sums. The normalization is done by all values between **normalization_range_lower_limit** and **normalization_range_upper_limit**, except for the frequency slices around the **known_frequencies**
+
