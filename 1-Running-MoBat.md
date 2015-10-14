@@ -1,8 +1,10 @@
 In order to run an application using the tracking input obtained from a MoBat-Server three steps have to be considered:
 
-1. Starting the provided MoBat-Server with an appropriate config-file
-2. Starting your own application that receives the input from MoBat
-3. Playing suitable sounds with your own smartphone
+1. [Starting the provided MoBat-Server with an appropriate config-file](https://github.com/mmbuw/mobat/wiki/1-Running-MoBat#1-starting-the-mobat-server)
+
+2. [Starting your own application that receives the input from MoBat](https://github.com/mmbuw/mobat/wiki/1-Running-MoBat#2-starting-your-own-application)
+
+3. [Playing suitable sounds with your own smartphone](https://github.com/mmbuw/mobat/wiki/1-Running-MoBat#3-playing-suitable-sounds-on-your-smartphone)
 
 In the following, some comments are made regarding the **server** and the **client application** as well as the **sound emitting smartphone app**, which might come in handy in using MoBat the first time.
 
